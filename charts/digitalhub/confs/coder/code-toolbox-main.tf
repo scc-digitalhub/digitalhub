@@ -681,6 +681,7 @@ resource "kubernetes_deployment_v1" "code-toolbox" {
         "com.coder.user.id"        = data.coder_workspace_owner.me.id
         "com.coder.user.username"  = data.coder_workspace_owner.me.name
         "dhcore/user"              = local.sanitized_email
+        "dhcore/template"          = data.coder_parameter.gpu.value == "false" ? "default" : data.coder_parameter.gpu.value
       },
     local.decoded_labels)
     annotations = {
@@ -716,6 +717,7 @@ resource "kubernetes_deployment_v1" "code-toolbox" {
           "com.coder.user.id"        = data.coder_workspace_owner.me.id
           "com.coder.user.username"  = data.coder_workspace_owner.me.name
           "dhcore/user"              = local.sanitized_email
+          "dhcore/template"          = data.coder_parameter.gpu.value == "false" ? "default" : data.coder_parameter.gpu.value
         }
       }
       spec {
