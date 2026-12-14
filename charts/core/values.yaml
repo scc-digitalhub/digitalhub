@@ -1280,17 +1280,17 @@ runtime:
       # runtime.python.serverless.tag3_14 -- Python 3.14 serverless tag.
       tag3_14: 3.14-0.16.1
     #  runtime.python.tag3_10 -- Python runtime 3.10  tag
-    tag3_10: 3.10-0.16.0
+    tag3_10: 3.10-0.16.1
     #  runtime.python.tag3_11 -- Python runtime 3.11 tag
-    tag3_11: 3.11-0.16.0
+    tag3_11: 3.11-0.16.1
     #  runtime.python.tag3_12 -- Python runtime 3.12 tag
-    tag3_12: 3.12-0.16.0
+    tag3_12: 3.12-0.16.1
     #  runtime.python.tag3_13 -- Python runtime 3.13 tag
-    tag3_13: 3.13-0.16.0
+    tag3_13: 3.13-0.16.1
     # runtime.python.tag3_14 -- Python 3.14 runtime tag.
-    tag3_14: 3.14-0.16.0
+    tag3_14: 3.14-0.16.1
     # runtime.python.tag3_9 -- Python 3.9 runtime tag.
-    tag3_9: 3.9-0.16.0
+    tag3_9: 3.9-0.16.1
     # runtime.python.useBetaDependencies -- Allow beta dependencies.
     useBetaDependencies: false
     # runtime.python.userId -- User ID; empty inherits workload security settings.
@@ -1302,7 +1302,7 @@ runtime:
     #  runtime.ray.backoffLimit -- Ray job backoff limit
     backoffLimit: "0"
     # runtime.ray.dependencies -- Ray runtime dependencies
-    dependencies: digitalhub-runtime-python==0.16.0b9,digitalhub-runtime-ray==0.16.0b10
+    dependencies: digitalhub-runtime-python==0.16.1,digitalhub-runtime-ray==0.16.1
     #  runtime.ray.dependencyFormat -- Ray runtime dependency format
     dependencyFormat: "pip"
     #  runtime.ray.duration -- Ray job duration
@@ -1352,7 +1352,7 @@ runtime:
     # runtime.servicegraph.image -- ServiceGraph repository.
     image: ghcr.io/scc-digitalhub/digitalhub-servicegraph
     # runtime.servicegraph.tag -- ServiceGraph tag.
-    tag: 0.16.0
+    tag: 0.1.0
     # runtime.servicegraph.userId -- User ID; empty inherits workload security settings.
     userId: ""
     # runtime.servicegraph.volumeSize -- Runtime volume size.
