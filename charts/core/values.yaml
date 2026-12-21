@@ -1056,6 +1056,8 @@ runtime:
       tag3_12: ""
       # runtime.guardrail.baseImage.tag3_13 -- Python 3.13 base tag override.
       tag3_13: ""
+      # runtime.guardrail.baseImage.tag3_14 -- Python 3.14 base tag override.
+      tag3_14: ""
     # runtime.guardrail.command -- Command; empty inherits Python.
     command: ""
     # runtime.guardrail.dependencies -- Runtime dependencies.
@@ -1080,6 +1082,8 @@ runtime:
       tag3_12: ""
       # runtime.guardrail.serverless.tag3_13 -- Python 3.13 serverless tag override.
       tag3_13: ""
+      # runtime.guardrail.serverless.tag3_14 -- Python 3.14 serverless tag override.
+      tag3_14: ""
     # runtime.guardrail.tag3_10 -- Python 3.10 runtime tag override.
     tag3_10: ""
     # runtime.guardrail.tag3_11 -- Python 3.11 runtime tag override.
@@ -1088,6 +1092,8 @@ runtime:
     tag3_12: ""
     # runtime.guardrail.tag3_13 -- Python 3.13 runtime tag override.
     tag3_13: ""
+    # runtime.guardrail.tag3_14 -- Python 3.14 runtime tag override.
+    tag3_14: ""
     # runtime.guardrail.useBetaDependencies -- Use beta dependencies; null inherits Python.
     useBetaDependencies: null
     # runtime.guardrail.userId -- User ID; empty inherits Python.
@@ -1128,9 +1134,11 @@ runtime:
       tag3_12: ""
       #  runtime.hydra.base.tag3_13 -- Python 3.13 base tag override.
       tag3_13: ""
+      #  runtime.hydra.base.tag3_14 -- Python 3.14 base tag override.
+      tag3_14: ""
     command: ""
     #  runtime.hydra.dependencies -- Hydra runtime dependencies
-    dependencies: digitalhub-runtime-hydra==0.16.1b1
+    dependencies: digitalhub-runtime-hydra==0.16.1
     #  runtime.hydra.groupId -- Group ID; empty inherits Python.
     groupId: ""
     #  runtime.hydra.homeDir -- Home directory; empty inherits Python.
@@ -1151,6 +1159,8 @@ runtime:
       tag3_12: ""
       #  runtime.hydra.serverless.tag3_13 -- Python 3.13 serverless tag override.
       tag3_13: ""
+      #  runtime.hydra.serverless.tag3_14 -- Python 3.14 serverless tag override.
+      tag3_14: ""
     #  runtime.hydra.tag3_10 -- Python 3.10 runtime tag override.
     tag3_10: ""
     #  runtime.hydra.tag3_11 -- Python 3.11 runtime tag override.
@@ -1159,6 +1169,8 @@ runtime:
     tag3_12: ""
     #  runtime.hydra.tag3_13 -- Python 3.13 runtime tag override.
     tag3_13: ""
+    #  runtime.hydra.tag3_14 -- Python 3.14 runtime tag override.
+    tag3_14: ""
     #  runtime.hydra.useBetaDependencies -- Use beta dependencies; null inherits Python.
     useBetaDependencies: ""
     #  runtime.hydra.userId -- User ID; empty inherits Python.
@@ -1201,6 +1213,8 @@ runtime:
       tag3_12: ""
       # runtime.openInference.baseImage.tag3_13 -- Python 3.13 base tag override.
       tag3_13: ""
+      # runtime.openInference.baseImage.tag3_14 -- Python 3.14 base tag override.
+      tag3_14: ""
     # runtime.openInference.command -- Command; empty inherits Python.
     command: ""
     # runtime.openInference.dependencies -- Runtime dependencies.
@@ -1225,6 +1239,8 @@ runtime:
       tag3_12: ""
       # runtime.openInference.serverless.tag3_13 -- Python 3.13 serverless tag override.
       tag3_13: ""
+      # runtime.openInference.serverless.tag3_14 -- Python 3.14 serverless tag override.
+      tag3_14: ""
     # runtime.openInference.tag3_10 -- Python 3.10 runtime tag override.
     tag3_10: ""
     # runtime.openInference.tag3_11 -- Python 3.11 runtime tag override.
@@ -1233,6 +1249,8 @@ runtime:
     tag3_12: ""
     # runtime.openInference.tag3_13 -- Python 3.13 runtime tag override.
     tag3_13: ""
+    # runtime.openInference.tag3_14 -- Python 3.14 runtime tag override.
+    tag3_14: ""
     # runtime.openInference.useBetaDependencies -- Use beta dependencies; null inherits Python.
     useBetaDependencies: null
     # runtime.openInference.userId -- User ID; empty inherits Python.
@@ -1380,19 +1398,20 @@ runtime:
         #  runtime.tvm.builder.onnx.image -- ONNX builder image
         image: ghcr.io/scc-digitalhub/tvm-toolkit
         #  runtime.tvm.builder.onnx.tag -- ONNX builder tag
-        tag: 0.26.0-r2
+        tag: 0.16.3-tvm0.26.0
       #  runtime.tvm.builder.tflite -- TFLite builder settings
       tflite:
         #  runtime.tvm.builder.tflite.image -- TFLite builder image
         image: ghcr.io/scc-digitalhub/tvm-toolkit
         #  runtime.tvm.builder.tflite.tag -- TFLite builder tag
-        tag: 0.26.0-r2
+        tag: 0.16.3-tvm0.26.0
     #  runtime.tvm.compiler -- TVM compiler settings
     compiler:
       #  runtime.tvm.compiler.image -- TVM compiler image
       image: ghcr.io/scc-digitalhub/tvm-toolkit
       #  runtime.tvm.compiler.tag -- TVM compiler tag
-      tag: 0.26.0-r2
+      tag: 0.16.3-tvm0.26.0
+      tagCuda: 0.16.3-tvm0.26.0-cuda13.2.1
     #  runtime.tvm.groupId -- Group ID; empty inherits workload security settings.
     groupId: ""
     #  runtime.tvm.homeDir -- Runtime home directory.
@@ -1402,7 +1421,8 @@ runtime:
       #  runtime.tvm.server.image -- TVM server image
       image: ghcr.io/scc-digitalhub/tvm-runtime-go
       #  runtime.tvm.server.tag -- TVM server tag
-      tag: 0.26.0-r3
+      tag: 0.16.3-tvm0.26.0
+      tagCuda: 0.16.3-tvm0.26.0-cuda13.2.1
     #  runtime.tvm.userId -- User ID; empty inherits workload security settings.
     userId: ""
     #  runtime.tvm.volumeSize -- Model volume size.
