@@ -582,6 +582,25 @@ entries:
     version: 0.1.0
   core:
   - apiVersion: v2
+    appVersion: 0.16.1-beta8
+    created: "2026-12-21T08:59:52.800104515Z"
+    description: DigitalHub Core is part of the DigitalHub platform, and depends on
+      external components to support the complete set of functionalities.
+    digest: 7e7782d15698064a9b19d4c7ca15e7badbe87be07eca08fab584f4101d9beb9b
+    home: https://github.com/scc-digitalhub/digitalhub/tree/main/charts/core
+    maintainers:
+    - name: ffais
+      url: https://github.com/ffais
+    - name: calcagiara
+      url: https://github.com/Calcagiara
+    name: core
+    sources:
+    - https://github.com/scc-digitalhub/digitalhub-core
+    type: application
+    urls:
+    - https://github.com/scc-digitalhub/digitalhub/releases/download/core-1.1.4/core-1.1.4.tgz
+    version: 1.1.4
+  - apiVersion: v2
     appVersion: 0.16.0
     created: "2026-11-13T13:06:18.029952393Z"
     description: DigitalHub Core is part of the DigitalHub platform, and depends on
@@ -30995,4 +31014,4 @@ entries:
     urls:
     - https://github.com/scc-digitalhub/digitalhub/releases/download/resources-profile-generator-0.1.0/resources-profile-generator-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-17T12:45:14.571891842Z"
+generated: "2026-12-21T08:59:53.113092297Z"
