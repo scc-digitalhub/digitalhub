@@ -91,6 +91,7 @@ data:
   RUNTIME_GUARDRAIL_BASE_IMAGE_3_11: {{ printf "%s:%s" (.Values.runtime.guardrail.baseImage.image | default .Values.runtime.python.baseImage.image) (.Values.runtime.guardrail.baseImage.tag3_11 | default .Values.runtime.python.baseImage.tag3_11) | quote }}
   RUNTIME_GUARDRAIL_BASE_IMAGE_3_12: {{ printf "%s:%s" (.Values.runtime.guardrail.baseImage.image | default .Values.runtime.python.baseImage.image) (.Values.runtime.guardrail.baseImage.tag3_12 | default .Values.runtime.python.baseImage.tag3_12) | quote }}
   RUNTIME_GUARDRAIL_BASE_IMAGE_3_13: {{ printf "%s:%s" (.Values.runtime.guardrail.baseImage.image | default .Values.runtime.python.baseImage.image) (.Values.runtime.guardrail.baseImage.tag3_13 | default .Values.runtime.python.baseImage.tag3_13) | quote }}
+  RUNTIME_GUARDRAIL_BASE_IMAGE_3_14: {{ printf "%s:%s" (.Values.runtime.guardrail.baseImage.image | default .Values.runtime.python.baseImage.image) (.Values.runtime.guardrail.baseImage.tag3_14 | default .Values.runtime.python.baseImage.tag3_14) | quote }}
   RUNTIME_GUARDRAIL_COMMAND: {{ .Values.runtime.guardrail.command | default .Values.runtime.python.command | quote }}
   RUNTIME_GUARDRAIL_DEPENDENCIES: {{ .Values.runtime.guardrail.dependencies | quote }}
   RUNTIME_GUARDRAIL_GROUP_ID: {{ .Values.runtime.guardrail.groupId | toString | default (.Values.runtime.python.groupId | toString) | default (.Values.additionalConfig.security.group | toString) | quote }}
@@ -99,11 +100,13 @@ data:
   RUNTIME_GUARDRAIL_IMAGE_3_11: {{ printf "%s:%s" (.Values.runtime.guardrail.image | default .Values.runtime.python.image) (.Values.runtime.guardrail.tag3_11 | default .Values.runtime.python.tag3_11) | quote }}
   RUNTIME_GUARDRAIL_IMAGE_3_12: {{ printf "%s:%s" (.Values.runtime.guardrail.image | default .Values.runtime.python.image) (.Values.runtime.guardrail.tag3_12 | default .Values.runtime.python.tag3_12) | quote }}
   RUNTIME_GUARDRAIL_IMAGE_3_13: {{ printf "%s:%s" (.Values.runtime.guardrail.image | default .Values.runtime.python.image) (.Values.runtime.guardrail.tag3_13 | default .Values.runtime.python.tag3_13) | quote }}
+  RUNTIME_GUARDRAIL_IMAGE_3_14: {{ printf "%s:%s" (.Values.runtime.guardrail.image | default .Values.runtime.python.image) (.Values.runtime.guardrail.tag3_14 | default .Values.runtime.python.tag3_14) | quote }}
   RUNTIME_GUARDRAIL_INSTALL_DEPENDENCIES: {{ ternary .Values.runtime.python.installDependencies .Values.runtime.guardrail.installDependencies (kindIs "invalid" .Values.runtime.guardrail.installDependencies) | quote }}
   RUNTIME_GUARDRAIL_SERVERLESS_IMAGE_3_10: {{ printf "%s:%s" (.Values.runtime.guardrail.serverless.image | default .Values.runtime.python.serverless.image) (.Values.runtime.guardrail.serverless.tag3_10 | default .Values.runtime.python.serverless.tag3_10) | quote }}
   RUNTIME_GUARDRAIL_SERVERLESS_IMAGE_3_11: {{ printf "%s:%s" (.Values.runtime.guardrail.serverless.image | default .Values.runtime.python.serverless.image) (.Values.runtime.guardrail.serverless.tag3_11 | default .Values.runtime.python.serverless.tag3_11) | quote }}
   RUNTIME_GUARDRAIL_SERVERLESS_IMAGE_3_12: {{ printf "%s:%s" (.Values.runtime.guardrail.serverless.image | default .Values.runtime.python.serverless.image) (.Values.runtime.guardrail.serverless.tag3_12 | default .Values.runtime.python.serverless.tag3_12) | quote }}
   RUNTIME_GUARDRAIL_SERVERLESS_IMAGE_3_13: {{ printf "%s:%s" (.Values.runtime.guardrail.serverless.image | default .Values.runtime.python.serverless.image) (.Values.runtime.guardrail.serverless.tag3_13 | default .Values.runtime.python.serverless.tag3_13) | quote }}
+  RUNTIME_GUARDRAIL_SERVERLESS_IMAGE_3_14: {{ printf "%s:%s" (.Values.runtime.guardrail.serverless.image | default .Values.runtime.python.serverless.image) (.Values.runtime.guardrail.serverless.tag3_14 | default .Values.runtime.python.serverless.tag3_14) | quote }}
   RUNTIME_GUARDRAIL_USER_ID: {{ .Values.runtime.guardrail.userId | toString | default (.Values.runtime.python.userId | toString) | default (.Values.additionalConfig.security.user | toString) | quote }}
   RUNTIME_GUARDRAIL_USE_BETA_DEPENDENCIES: {{ ternary .Values.runtime.python.useBetaDependencies .Values.runtime.guardrail.useBetaDependencies (kindIs "invalid" .Values.runtime.guardrail.useBetaDependencies) | quote }}
   RUNTIME_GUARDRAIL_VOLUME_SIZE: {{ .Values.runtime.guardrail.volumeSize | default .Values.runtime.python.volumeSize | quote }}
@@ -111,6 +114,7 @@ data:
   RUNTIME_OPENINFERENCE_BASE_IMAGE_3_11: {{ printf "%s:%s" (.Values.runtime.openInference.baseImage.image | default .Values.runtime.python.baseImage.image) (.Values.runtime.openInference.baseImage.tag3_11 | default .Values.runtime.python.baseImage.tag3_11) | quote }}
   RUNTIME_OPENINFERENCE_BASE_IMAGE_3_12: {{ printf "%s:%s" (.Values.runtime.openInference.baseImage.image | default .Values.runtime.python.baseImage.image) (.Values.runtime.openInference.baseImage.tag3_12 | default .Values.runtime.python.baseImage.tag3_12) | quote }}
   RUNTIME_OPENINFERENCE_BASE_IMAGE_3_13: {{ printf "%s:%s" (.Values.runtime.openInference.baseImage.image | default .Values.runtime.python.baseImage.image) (.Values.runtime.openInference.baseImage.tag3_13 | default .Values.runtime.python.baseImage.tag3_13) | quote }}
+  RUNTIME_OPENINFERENCE_BASE_IMAGE_3_14: {{ printf "%s:%s" (.Values.runtime.openInference.baseImage.image | default .Values.runtime.python.baseImage.image) (.Values.runtime.openInference.baseImage.tag3_14 | default .Values.runtime.python.baseImage.tag3_14) | quote }}
   RUNTIME_OPENINFERENCE_COMMAND: {{ .Values.runtime.openInference.command | default .Values.runtime.python.command | quote }}
   RUNTIME_OPENINFERENCE_DEPENDENCIES: {{ .Values.runtime.openInference.dependencies | quote }}
   RUNTIME_OPENINFERENCE_GROUP_ID: {{ .Values.runtime.openInference.groupId | toString | default (.Values.runtime.python.groupId | toString) | default (.Values.additionalConfig.security.group | toString) | quote }}
@@ -119,11 +123,13 @@ data:
   RUNTIME_OPENINFERENCE_IMAGE_3_11: {{ printf "%s:%s" (.Values.runtime.openInference.image | default .Values.runtime.python.image) (.Values.runtime.openInference.tag3_11 | default .Values.runtime.python.tag3_11) | quote }}
   RUNTIME_OPENINFERENCE_IMAGE_3_12: {{ printf "%s:%s" (.Values.runtime.openInference.image | default .Values.runtime.python.image) (.Values.runtime.openInference.tag3_12 | default .Values.runtime.python.tag3_12) | quote }}
   RUNTIME_OPENINFERENCE_IMAGE_3_13: {{ printf "%s:%s" (.Values.runtime.openInference.image | default .Values.runtime.python.image) (.Values.runtime.openInference.tag3_13 | default .Values.runtime.python.tag3_13) | quote }}
+  RUNTIME_OPENINFERENCE_IMAGE_3_14: {{ printf "%s:%s" (.Values.runtime.openInference.image | default .Values.runtime.python.image) (.Values.runtime.openInference.tag3_14 | default .Values.runtime.python.tag3_14) | quote }}
   RUNTIME_OPENINFERENCE_INSTALL_DEPENDENCIES: {{ ternary .Values.runtime.python.installDependencies .Values.runtime.openInference.installDependencies (kindIs "invalid" .Values.runtime.openInference.installDependencies) | quote }}
   RUNTIME_OPENINFERENCE_SERVERLESS_IMAGE_3_10: {{ printf "%s:%s" (.Values.runtime.openInference.serverless.image | default .Values.runtime.python.serverless.image) (.Values.runtime.openInference.serverless.tag3_10 | default .Values.runtime.python.serverless.tag3_10) | quote }}
   RUNTIME_OPENINFERENCE_SERVERLESS_IMAGE_3_11: {{ printf "%s:%s" (.Values.runtime.openInference.serverless.image | default .Values.runtime.python.serverless.image) (.Values.runtime.openInference.serverless.tag3_11 | default .Values.runtime.python.serverless.tag3_11) | quote }}
   RUNTIME_OPENINFERENCE_SERVERLESS_IMAGE_3_12: {{ printf "%s:%s" (.Values.runtime.openInference.serverless.image | default .Values.runtime.python.serverless.image) (.Values.runtime.openInference.serverless.tag3_12 | default .Values.runtime.python.serverless.tag3_12) | quote }}
   RUNTIME_OPENINFERENCE_SERVERLESS_IMAGE_3_13: {{ printf "%s:%s" (.Values.runtime.openInference.serverless.image | default .Values.runtime.python.serverless.image) (.Values.runtime.openInference.serverless.tag3_13 | default .Values.runtime.python.serverless.tag3_13) | quote }}
+  RUNTIME_OPENINFERENCE_SERVERLESS_IMAGE_3_14: {{ printf "%s:%s" (.Values.runtime.openInference.serverless.image | default .Values.runtime.python.serverless.image) (.Values.runtime.openInference.serverless.tag3_14 | default .Values.runtime.python.serverless.tag3_14) | quote }}
   RUNTIME_OPENINFERENCE_USER_ID: {{ .Values.runtime.openInference.userId | toString | default (.Values.runtime.python.userId | toString) | default (.Values.additionalConfig.security.user | toString) | quote }}
   RUNTIME_OPENINFERENCE_USE_BETA_DEPENDENCIES: {{ ternary .Values.runtime.python.useBetaDependencies .Values.runtime.openInference.useBetaDependencies (kindIs "invalid" .Values.runtime.openInference.useBetaDependencies) | quote }}
   RUNTIME_OPENINFERENCE_VOLUME_SIZE: {{ .Values.runtime.openInference.volumeSize | default .Values.runtime.python.volumeSize | quote }}
@@ -181,6 +187,7 @@ data:
   JWT_KEYSTORE_PATH: "{{ .Values.keystore.keystorePath }}/keystore.jwks"
   JWT_KEYSTORE_KID: {{ .Values.keystore.keystoreKid | quote }}
 {{- end }}
+  JWT_PERSONAL_TOKEN_DURATION: {{ .Values.coreTokens.personalTokenDuration | quote }}
   JWT_ACCESS_TOKEN_DURATION: {{ .Values.coreTokens.accessTokenDuration | quote }}
   JWT_REFRESH_TOKEN_DURATION: {{ .Values.coreTokens.refreshTokenDuration | quote }}
   S3_CREDENTIALS_PROVIDER: {{ if .Values.s3.enabled }}"true"{{ else }}"false"{{ end }}
@@ -487,6 +494,7 @@ data:
   RUNTIME_HYDRA_BASE_IMAGE_3_11: {{ printf "%s:%s" (.Values.runtime.hydra.base.image | default .Values.runtime.python.baseImage.image) (.Values.runtime.hydra.base.tag3_11 | default .Values.runtime.python.baseImage.tag3_11) | quote }}
   RUNTIME_HYDRA_BASE_IMAGE_3_12: {{ printf "%s:%s" (.Values.runtime.hydra.base.image | default .Values.runtime.python.baseImage.image) (.Values.runtime.hydra.base.tag3_12 | default .Values.runtime.python.baseImage.tag3_12) | quote }}
   RUNTIME_HYDRA_BASE_IMAGE_3_13: {{ printf "%s:%s" (.Values.runtime.hydra.base.image | default .Values.runtime.python.baseImage.image) (.Values.runtime.hydra.base.tag3_13 | default .Values.runtime.python.baseImage.tag3_13) | quote }}
+  RUNTIME_HYDRA_BASE_IMAGE_3_14: {{ printf "%s:%s" (.Values.runtime.hydra.base.image | default .Values.runtime.python.baseImage.image) (.Values.runtime.hydra.base.tag3_14 | default .Values.runtime.python.baseImage.tag3_14) | quote }}
   RUNTIME_HYDRA_COMMAND: {{ .Values.runtime.hydra.command | default .Values.runtime.python.command | quote }}
   RUNTIME_HYDRA_GROUP_ID: {{ .Values.runtime.hydra.groupId | default .Values.runtime.python.groupId | quote }}
   RUNTIME_HYDRA_HOME_DIR: {{ .Values.runtime.hydra.homeDir | default .Values.runtime.python.homeDir | quote }}
@@ -494,11 +502,13 @@ data:
   RUNTIME_HYDRA_IMAGE_3_11: {{ printf "%s:%s" (.Values.runtime.hydra.image | default .Values.runtime.python.image) (.Values.runtime.hydra.tag3_11 | default .Values.runtime.python.tag3_11) | quote }}
   RUNTIME_HYDRA_IMAGE_3_12: {{ printf "%s:%s" (.Values.runtime.hydra.image | default .Values.runtime.python.image) (.Values.runtime.hydra.tag3_12 | default .Values.runtime.python.tag3_12) | quote }}
   RUNTIME_HYDRA_IMAGE_3_13: {{ printf "%s:%s" (.Values.runtime.hydra.image | default .Values.runtime.python.image) (.Values.runtime.hydra.tag3_13 | default .Values.runtime.python.tag3_13) | quote }}
+  RUNTIME_HYDRA_IMAGE_3_14: {{ printf "%s:%s" (.Values.runtime.hydra.image | default .Values.runtime.python.image) (.Values.runtime.hydra.tag3_14 | default .Values.runtime.python.tag3_14) | quote }}
   RUNTIME_HYDRA_INSTALL_DEPENDENCIES: {{ .Values.runtime.hydra.installDependencies | default .Values.runtime.python.installDependencies | quote }}
   RUNTIME_HYDRA_SERVERLESS_IMAGE_3_10: {{ printf "%s:%s" (.Values.runtime.hydra.serverless.image | default .Values.runtime.python.serverless.image) (.Values.runtime.hydra.serverless.tag3_10 | default .Values.runtime.python.serverless.tag3_10) | quote }}
   RUNTIME_HYDRA_SERVERLESS_IMAGE_3_11: {{ printf "%s:%s" (.Values.runtime.hydra.serverless.image | default .Values.runtime.python.serverless.image) (.Values.runtime.hydra.serverless.tag3_11 | default .Values.runtime.python.serverless.tag3_11) | quote }}
   RUNTIME_HYDRA_SERVERLESS_IMAGE_3_12: {{ printf "%s:%s" (.Values.runtime.hydra.serverless.image | default .Values.runtime.python.serverless.image) (.Values.runtime.hydra.serverless.tag3_12 | default .Values.runtime.python.serverless.tag3_12) | quote }}
   RUNTIME_HYDRA_SERVERLESS_IMAGE_3_13: {{ printf "%s:%s" (.Values.runtime.hydra.serverless.image | default .Values.runtime.python.serverless.image) (.Values.runtime.hydra.serverless.tag3_13 | default .Values.runtime.python.serverless.tag3_13) | quote }}
+  RUNTIME_HYDRA_SERVERLESS_IMAGE_3_14: {{ printf "%s:%s" (.Values.runtime.hydra.serverless.image | default .Values.runtime.python.serverless.image) (.Values.runtime.hydra.serverless.tag3_14 | default .Values.runtime.python.serverless.tag3_14) | quote }}
   RUNTIME_HYDRA_USER_ID: {{ .Values.runtime.hydra.userId | default .Values.runtime.python.userId | quote }}
   RUNTIME_HYDRA_USE_BETA_DEPENDENCIES: {{ .Values.runtime.hydra.useBetaDependencies | default .Values.runtime.python.useBetaDependencies | quote }}
   RUNTIME_HYDRA_VOLUME_SIZE: {{ .Values.runtime.hydra.volumeSize | default .Values.runtime.python.volumeSize | quote }}
@@ -526,9 +536,11 @@ data:
   RUNTIME_TVM_BUILDER_ONNX: {{ printf "%s:%s" (.Values.runtime.tvm.builder.onnx.image) (.Values.runtime.tvm.builder.onnx.tag) | quote }}
   RUNTIME_TVM_BUILDER_TFLITE: {{ printf "%s:%s" (.Values.runtime.tvm.builder.tflite.image) (.Values.runtime.tvm.builder.tflite.tag) | quote }}
   RUNTIME_TVM_COMPILER: {{ printf "%s:%s" (.Values.runtime.tvm.compiler.image) (.Values.runtime.tvm.compiler.tag) | quote }}
+  RUNTIME_TVM_COMPILER_CUDA: {{ printf "%s:%s" (.Values.runtime.tvm.compiler.image) (.Values.runtime.tvm.compiler.tagCuda) | quote }}
   RUNTIME_TVM_GROUP_ID: {{ .Values.runtime.tvm.groupId | default .Values.additionalConfig.security.group | quote }}
   RUNTIME_TVM_HOME_DIR: {{ .Values.runtime.tvm.homeDir | quote }}
   RUNTIME_TVM_SERVE: {{ printf "%s:%s" (.Values.runtime.tvm.serve.image) (.Values.runtime.tvm.serve.tag) | quote }}
+  RUNTIME_TVM_SERVE_CUDA: {{ printf "%s:%s" (.Values.runtime.tvm.serve.image) (.Values.runtime.tvm.serve.tagCuda) | quote }}
   RUNTIME_TVM_USER_ID: {{ .Values.runtime.tvm.userId | default .Values.additionalConfig.security.user | quote }}
   RUNTIME_TVM_VOLUME_SIZE: {{ .Values.runtime.tvm.volumeSize | quote }}
   TRIVY_IMAGE: {{ printf "%s:%s" (.Values.trivy.image) (.Values.trivy.tag) | quote }}
