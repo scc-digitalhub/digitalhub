@@ -135,13 +135,12 @@ rules:
   resources:
   - rayjobs
   - rayclusters
+  - rayservices
   verbs:
   - get
   - list
   - create
-  - update
   - delete
-  - patch
 {{- end }}
 {{- if .Values.customRoles }}
 {{- toYaml .Values.customRoles }}

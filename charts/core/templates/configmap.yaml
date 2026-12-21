@@ -181,6 +181,7 @@ data:
   JWT_KEYSTORE_PATH: "{{ .Values.keystore.keystorePath }}/keystore.jwks"
   JWT_KEYSTORE_KID: {{ .Values.keystore.keystoreKid | quote }}
 {{- end }}
+  JWT_PERSONAL_TOKEN_DURATION: {{ .Values.coreTokens.personalTokenDuration | quote }}
   JWT_ACCESS_TOKEN_DURATION: {{ .Values.coreTokens.accessTokenDuration | quote }}
   JWT_REFRESH_TOKEN_DURATION: {{ .Values.coreTokens.refreshTokenDuration | quote }}
   S3_CREDENTIALS_PROVIDER: {{ if .Values.s3.enabled }}"true"{{ else }}"false"{{ end }}
